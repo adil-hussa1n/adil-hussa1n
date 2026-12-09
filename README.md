@@ -151,7 +151,7 @@ status: Open to high-impact engineering challenges, SaaS products & AI initiativ
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍽️ OmniPOS — Restaurant Management SaaS</h3>
+      <h3>🍽️ Restaurant Management SaaS</h3>
       <p>
         <img src="https://img.shields.io/badge/Status-Live_Product-10B981?style=flat-square" />
         <img src="https://img.shields.io/badge/Stack-React_19_+_Laravel-FF2D20?style=flat-square" />

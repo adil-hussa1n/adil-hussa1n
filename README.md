@@ -33,8 +33,8 @@ degree: B.Sc. in Computer Science & Engineering, Leading University (May 2025)
 leadership: Former General Secretary, Steering Committee (2024–2025), LUCC
 domains:
   - Enterprise Multi-Tenant SaaS Architecture & Concurrency Control
-  - Deep Learning & Computer Vision (YOLOv8, OpenCV, PyTorch)
-  - Natural Language Processing & Model Inference (FastAPI, Scikit-Learn)
+  - Deep Learning & Computer Vision (YOLO26, Intel OpenVINO, OpenCV)
+  - Explainable ML & Model Inference (FastAPI, Scikit-Learn, SHAP)
   - Distributed Backend Services & Real-Time Sync (Socket.IO, Redis, MySQL)
 status: Open to high-impact engineering challenges, SaaS products & AI initiatives
 ```
@@ -196,36 +196,36 @@ status: Open to high-impact engineering challenges, SaaS products & AI initiativ
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔮 AI Personality Predictor</h3>
+      <h3>🫀 CardioAI — Heart Disease Prediction & Explainer</h3>
       <p>
         <img src="https://img.shields.io/badge/Model-Scikit--Learn-F7931E?style=flat-square" />
-        <img src="https://img.shields.io/badge/Inference-FastAPI-009688?style=flat-square" />
+        <img src="https://img.shields.io/badge/Explainable_AI-SHAP-2563EB?style=flat-square" />
       </p>
-      <p>Predicts Myers-Briggs (MBTI) personality types from unstructured natural language text and document uploads using a custom NLP pipeline.</p>
+      <p>End-to-end ML system predicting coronary heart disease risk (86.88% accuracy, 94.91% ROC-AUC) with explainable AI insights using SHAP.</p>
       <ul>
-        <li><b>Text Preprocessing:</b> URL removal, custom stop-words, and lemmatization with spaCy/NLTK.</li>
-        <li><b>Confidence Breakdown:</b> Interactive probability distribution charts powered by Plotly.</li>
+        <li><b>Clinical Pipeline:</b> IQR outlier capping, cardiovascular feature engineering, and 7-model comparison.</li>
+        <li><b>Interactive UI & API:</b> FastAPI REST service with SQLite logging and Streamlit dashboard with Plotly &amp; PDF export.</li>
       </ul>
-      <p><b>Stack:</b> <code>Next.js 15</code> <code>FastAPI</code> <code>Python</code> <code>Scikit-Learn</code> <code>spaCy</code> <code>Plotly</code></p>
+      <p><b>Stack:</b> <code>Python</code> <code>FastAPI</code> <code>Streamlit</code> <code>Scikit-Learn</code> <code>SHAP</code> <code>Docker</code></p>
       <p>
-        <a href="https://ai-personality-prediction.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00C2FF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-        <a href="https://github.com/adil-hussa1n/AI-Personality-Prediction"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+        <a href="https://heart-disease-ai-production.up.railway.app"><img src="https://img.shields.io/badge/Live_Demo-00C2FF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+        <a href="https://github.com/adil-hussa1n/heart-disease-ai"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>👁️ Sentinel AI — Smart Camera Threat Detection</h3>
+      <h3>👁️ Hik-AI — Local-First AI Surveillance</h3>
       <p>
-        <img src="https://img.shields.io/badge/Model-YOLOv8-00FFFF?style=flat-square" />
-        <img src="https://img.shields.io/badge/Framework-PyTorch-EE4C2C?style=flat-square" />
+        <img src="https://img.shields.io/badge/Model-YOLO26-111827?style=flat-square" />
+        <img src="https://img.shields.io/badge/Accelerator-Intel_OpenVINO-0071C5?style=flat-square" />
       </p>
-      <p>Real-time video surveillance and computer vision pipeline for automated security perimeter breach monitoring and threat notification.</p>
+      <p>Local-first AI surveillance system upgrading Hikvision DVR/NVR CCTV with real-time YOLO26 + Intel OpenVINO detection over read-only RTSP streams.</p>
       <ul>
-        <li><b>High-FPS Stream Ingestion:</b> Hardware-accelerated inference loop using OpenCV & PyTorch.</li>
-        <li><b>Instant Alert Triggers:</b> Automated payload dispatches when unauthorized entities are classified.</li>
+        <li><b>Smart Security Rules:</b> Polygon intrusion, line-crossing, loitering, and false-alarm suppression.</li>
+        <li><b>Evidence & Alerts:</b> SHA-256-verified MP4 clips, Windows Credential Manager, and instant Telegram alerts.</li>
       </ul>
-      <p><b>Stack:</b> <code>Python</code> <code>OpenCV</code> <code>YOLOv8</code> <code>PyTorch</code> <code>FastAPI</code></p>
+      <p><b>Stack:</b> <code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>TypeScript</code> <code>Intel OpenVINO</code> <code>YOLO26</code></p>
       <p>
-        <a href="https://github.com/adil-hussa1n/Sentinel-AI"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+        <a href="https://github.com/adil-hussa1n/Hik-Ai"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
       </p>
     </td>
   </tr>
@@ -337,3 +337,4 @@ status: Open to high-impact engineering challenges, SaaS products & AI initiativ
 <p align="center">
   <sub>Designed with precision &bull; Maintained by <b><a href="https://github.com/adil-hussa1n">Adil Hussain</a></b> &bull; &copy; 2026</sub>
 </p>
+
